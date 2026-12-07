@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "Акула в тапках",
+    "category": "Популярные",
+    "price": 100000000000,
+    "isAvailable": true,
+    "description": "Мягкая игрушка в виде акулы в тапках.",
+    "image": "images/i.webp",
+    "rating": 4
+  },
+  {
+    "id": 2,
+    "title": "Разработчик пхп",
+    "category": "Разработка",
+    "price": 150,
+    "isAvailable": true,
+    "description": "Команда разработчиков PHP для учебного проекта.",
+    "image": "images/i (1).webp",
+    "rating": 4.1
+  },
+  {
+    "id": 3,
+    "title": "Автомат с напитками",
+    "category": "Популярные",
+    "price": 999999,
+    "isAvailable": true,
+    "description": "Автомат с напитками для учебного корпуса.",
+    "image": "images/i (2).webp",
+    "rating": 4.2
+  },
+  {
+    "id": 4,
+    "title": "Закрытая пара в 8 утра",
+    "category": "Новинки",
+    "price": 3,
+    "isAvailable": false,
+    "description": "Шуточный набор к ранней паре.",
+    "image": "images/i (5).webp",
+    "rating": 4.3
+  },
+  {
+    "id": 5,
+    "title": "Препод без автомата",
+    "category": "Популярные",
+    "price": 777,
+    "isAvailable": true,
+    "description": "Сувенир для поклонников студенческих мемов.",
+    "image": "images/i (4).webp",
+    "rating": 4.4
+  },
+  {
+    "id": 6,
+    "title": "Стипендия",
+    "category": "Новинки",
+    "price": 5000,
+    "isAvailable": false,
+    "description": "Сувенир на тему студенческой стипендии.",
+    "image": "images/i (3).webp",
+    "rating": 4.5
+  },
+  {
+    "id": 7,
+    "title": "Кофе из автомата",
+    "category": "Популярные",
+    "price": 50,
+    "isAvailable": true,
+    "description": "Порция кофе из автомата.",
+    "image": "images/i (2).webp",
+    "rating": 4.6
+  },
+  {
+    "id": 8,
+    "title": "Лаба без дедлайна",
+    "category": "Новинки",
+    "price": 12345,
+    "isAvailable": false,
+    "description": "Учебный набор для лабораторной работы.",
+    "image": "images/i (5).webp",
+    "rating": 4.7
+  },
+  {
+    "id": 9,
+    "title": "Скрипт на PHP",
+    "category": "Разработка",
+    "price": 2500,
+    "isAvailable": true,
+    "description": "Пример скрипта на PHP.",
+    "image": "images/i (1).webp",
+    "rating": 4.8
+  },
+  {
+    "id": 10,
+    "title": "Тапки препода",
+    "category": "Популярные",
+    "price": 100,
+    "isAvailable": true,
+    "description": "Удобные домашние тапочки.",
+    "image": "images/i.webp",
+    "rating": 4.9
+  },
+  {
+    "id": 11,
+    "title": "Шпаргалка 2.0",
+    "category": "Новинки",
+    "price": 300,
+    "isAvailable": true,
+    "description": "Компактный справочник для повторения материала.",
+    "image": "images/i (4).webp",
+    "rating": 4
+  },
+  {
+    "id": 12,
+    "title": "Баг в продакшене",
+    "category": "Разработка",
+    "price": 1,
+    "isAvailable": true,
+    "description": "Шуточный сувенир про ошибку в приложении.",
+    "image": "images/i (3).webp",
+    "rating": 4.1
+  }
+]
