@@ -12,11 +12,11 @@ export function ProductImage({ product }) {
   return <img src={import.meta.env.BASE_URL + product.image} alt={product.title} />;
 }
 
-export default function ProductCard({ product, onAdd }) {
+export default function ProductCard({ product, onAdd, heading: Heading = 'h2' }) {
   return (
     <article className="card">
       <ProductImage product={product} />
-      <h2>{product.title}</h2>
+      <Heading>{product.title}</Heading>
       <p>{product.description}</p>
       <p className="muted">{product.category} · {product.isAvailable ? 'В наличии' : 'Нет в наличии'}</p>
       <strong>{formatPrice(product.price)}</strong>

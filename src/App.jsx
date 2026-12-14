@@ -4,6 +4,7 @@ import CatalogPage from './pages/CatalogPage';
 import ProductPage from './pages/ProductPage';
 import OrderPage from './pages/OrderPage';
 import CartPage from './pages/CartPage';
+import HomePage from './pages/HomePage';
 
 const cartKey = 'kr5-cart';
 
@@ -17,16 +18,6 @@ function readCart() {
   } catch {
     return [];
   }
-}
-
-function HomePage() {
-  return (
-    <section className="hero">
-      <h1>Учебный магазин</h1>
-      <p>Товары из предыдущих контрольных работ. Найдите товар, добавьте его в корзину и оформите заявку.</p>
-      <Link className="button" to="/catalog">Открыть каталог</Link>
-    </section>
-  );
 }
 
 function NotFoundPage() {
@@ -71,7 +62,7 @@ export default function App() {
       <main className="wrap">
         <p className="visually-hidden" role="status">{notice}</p>
         <Routes>
-          <Route path="/" element={<HomePage />} />
+          <Route path="/" element={<HomePage onAdd={add} />} />
           <Route path="/catalog" element={<CatalogPage onAdd={add} />} />
           <Route path="/catalog/:productId" element={<ProductPage onAdd={add} />} />
           <Route path="/order" element={<OrderPage key={location.search} />} />
